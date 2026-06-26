@@ -14,6 +14,7 @@
     rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -31,8 +32,15 @@
       --display: -apple-system, system-ui, serif;
       --mono: 'Atkinson Hyperlegible Mono', ui-monospace, monospace;
       --jp: 'Noto Sans JP', -apple-system, sans-serif;
+      --jp-serif: 'Shippori Mincho B1', 'Noto Serif JP', serif;
       --tc: 'Noto Serif TC', -apple-system, serif;
       --tcsans: 'Noto Sans TC', -apple-system, sans-serif;
+
+      /* Per-language heading / content indirection. Reassigned per
+         html[lang] below. Selectors that opt into per-lang typography
+         use var(--heading) and var(--content) instead of hard-coding. */
+      --heading: var(--display);
+      --content: var(--display);
       color-scheme: light;
 
       /* ── Glassmorphism tokens ────────────────────────────── */
@@ -1288,13 +1296,33 @@
       display: none
     }
 
-    html[lang="ja"] body {
-      font-family: var(--jp)
-    }
+    /* Per-language body + heading font assignment. Content (body) uses a
+       sans for readability in dense paragraphs; headings use the
+       culture-appropriate display face. EN keeps the system serif/display.
+       Selectors are scoped tight so .mono / .demo-label etc. that opt into
+       mono explicitly are not overridden. */
+    html[lang="en"] { --heading: var(--display); --content: var(--display); }
+    html[lang="ja"] { --heading: var(--jp-serif); --content: var(--jp); }
+    html[lang="zh"] { --heading: var(--tc);       --content: var(--tcsans); }
 
-    html[lang="zh"] body {
-      font-family: var(--display)
-    }
+    html[lang="ja"] body { font-family: var(--content); }
+    html[lang="zh"] body { font-family: var(--content); }
+
+    html[lang="ja"] .hero h1,
+    html[lang="ja"] .tool h2,
+    html[lang="ja"] .section h3,
+    html[lang="ja"] .split .col h4,
+    html[lang="ja"] .step h5,
+    html[lang="zh"] .hero h1,
+    html[lang="zh"] .tool h2,
+    html[lang="zh"] .section h3,
+    html[lang="zh"] .split .col h4,
+    html[lang="zh"] .step h5,
+    html[lang="en"] .hero h1,
+    html[lang="en"] .tool h2,
+    html[lang="en"] .section h3,
+    html[lang="en"] .split .col h4,
+    html[lang="en"] .step h5 { font-family: var(--heading); }
 
     .demo-row {
       display: flex;

@@ -11,6 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=New+Tegomin&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -22,7 +23,14 @@
   --font-mono:'Atkinson Hyperlegible Mono',monospace;
   --font-sans:'Noto Sans JP',system-ui,sans-serif;
   --font-tc: 'Noto Serif TC', -apple-system, serif;
+  --font-tcsans:'Noto Sans TC', -apple-system, sans-serif;
   --font-jpn-serif:"New Tegomin","Shippori Mincho B1",serif;
+
+  /* Per-language heading / content indirection. Reassigned per
+     html[lang] below so .intro-tag and any heading consumer can opt
+     into the right face without inline overrides. */
+  --heading: var(--font-sans);
+  --content: var(--font-sans);
   --r:6px; --rl:10px;
   color-scheme:dark;
    --overlay: rgba(0,0,0,.4);
@@ -1013,6 +1021,15 @@ select:focus-visible{
    when the user (or auto-detect) picks another language. */
 .intro-tag-block,.intro-sub-block,.intro-body-block{text-align:center;margin:0 auto 18px;max-width:44ch}
 .intro-tag-block{margin-bottom:14px}
+
+/* Per-language heading + content fonts. Body content stays sans for
+   density; the --heading var lets headings opt into a serif. .cell-jpn
+   / .cell-zh and the intro-tag inline overrides keep their explicit
+   choice; this layer covers everything else that uses var(--heading)
+   or var(--content). */
+html[lang^="en"] { --heading: system-ui; --content: var(--font-sans); }
+html[lang^="ja"] { --heading: var(--font-jpn-serif); --content: var(--font-sans); }
+html[lang^="zh"] { --heading: var(--font-tc); --content: var(--font-tcsans); }
 
 /* Hide-by-default; the matching html[lang] rule re-shows one line. */
 .intro-en,.intro-ja,.intro-zh{display:none}
