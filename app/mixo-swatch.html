@@ -1079,6 +1079,16 @@ html[lang^="zh"] .intro-btn .intro-zh{display:inline}
   .intro-cert{height:36px}
 }
 
+/* Open-work list in the intro card (filled by _renderArsenal). */
+.intro-arsenal-title{font-family:var(--font-sans);font-size:13px;font-weight:600;color:var(--text);margin:18px 0 6px}
+html[lang^="en"] .intro-arsenal-title .intro-en,html[lang^="ja"] .intro-arsenal-title .intro-ja,html[lang^="zh"] .intro-arsenal-title .intro-zh,
+html[lang^="en"] .intro-arsenal .intro-en,html[lang^="ja"] .intro-arsenal .intro-ja,html[lang^="zh"] .intro-arsenal .intro-zh{display:inline}
+.intro-arsenal{list-style:none;margin:0 0 14px;padding:0;font-family:var(--font-sans);font-size:12px;line-height:1.5}
+.intro-arsenal li{display:grid;grid-template-columns:minmax(130px,auto) 1fr;gap:10px;padding:5px 0;border-bottom:1px solid var(--border)}
+.intro-arsenal a{color:var(--text);font-weight:600;text-decoration:none;white-space:nowrap}
+.intro-arsenal a:hover{color:var(--accent)}
+.intro-arsenal li > span{color:var(--muted)}
+
 .intro-foot{
   text-align:center;font-size:11px;color:var(--faint);font-family:var(--font-mono);
   letter-spacing:.04em;margin-top:6px;
@@ -1609,17 +1619,19 @@ html[lang^="zh"] .intro-btn .intro-zh{display:inline}
     </div>
 
     <div class="intro-body-block">
-      <p class="intro-body intro-en">Mixo Creative is a Taiwan-based professional design studio with an international outlook, specializing in brand identity geometry, 3D form design, and print production. Founded by Adrian Li, lecturer in the Department of Cultural and Creative Arts at The Education University of Hong Kong and First-Class Honours Master's graduate in Design Management from the Birmingham Institute of Art and Design, United Kingdom, the studio’s works have been officially recognized by Adobe Behance and featured by Cults3D in France.</p>
-      <p class="intro-body intro-zh">明上堂 Mixo Creative 是一家扎根於台灣、兼具國際視野的專業設計公司。香港教育大學文化及創新設計系講師、英國伯明罕藝術設計學院設計管理學一級榮譽碩士 Adrian Li 的工作室。明上堂歷年作品榮獲 Adobe Behance 官方平台認證、法國 Cults3D 精選推薦。深耕品牌識別幾何學、 3D 造型設計與印刷。</p>
-      <p class="intro-body intro-ja">明上堂（Mixo Creative）は、台湾に拠点を置きながら国際的な視野を併せ持つプロフェッショナルなデザイン会社です。香港教育大学の文化・イノベーションデザイン学科講師であり、英国バーミンガム芸術デザイン大学院にてデザインマネジメント学の一級栄誉修士（First Class Honours）を取得したアドリアン・リー（Adrian Li）のスタジオでもあります。明上堂のこれまでの作品は、Adobe Behanceの公式プラットフォームでの認定や、フランスのCults3Dでの厳選推奨を獲得しています。ブランドアイデンティティの幾何学、3Dモデリングデザイン、そして印刷技術の分野を深く追求しています。</p>
+      <p class="intro-body intro-en">Mixo Creative is a Taiwan-based design studio with an international outlook: brand identity geometry, 3D form design and print production, and the software that makes them work. It is the studio of Adrian Li, lecturer in the Department of Cultural and Creative Arts at The Education University of Hong Kong, with a First-Class Honours Master's in Design Management from the Birmingham Institute of Art and Design. Its work is recognised by Adobe Behance and featured by Cults3D in France.</p>
+      <p class="intro-body intro-zh">明上堂 Mixo Creative 是一家扎根台灣、兼具國際視野的設計工作室，專注品牌識別幾何、3D 造型設計與印刷製作，也親手打造讓這些工作順利運轉的軟體。工作室由 Adrian Li 主持：香港教育大學文化及創新設計系講師、英國伯明罕藝術設計學院設計管理學一級榮譽碩士。作品獲 Adobe Behance 官方認證、法國 Cults3D 精選推薦。</p>
+      <p class="intro-body intro-ja">明上堂（Mixo Creative）は、台湾を拠点に国際的な視野を持つデザインスタジオです。ブランドアイデンティティの幾何学、3D造形デザイン、印刷制作、そしてそれらを支えるソフトウェアまで手がけます。主宰は香港教育大学 文化・イノベーションデザイン学科講師、英国バーミンガム芸術デザイン大学院 デザインマネジメント学 一級栄誉修士のアドリアン・リー（Adrian Li）。作品は Adobe Behance の公式認定、フランス Cults3D の厳選推奨を受けています。</p>
 
  
 
       <p class="intro-body intro-zh">在跨足平面與立體設計的過程中，3D建模軟體不支援實體色彩管理，列印成 3D 實體模型往往難以控制色差。在平面或紙品印刷上，沒有使用專色的品牌設計，設計師與客户溝通時也面對選色導致校對螢幕色與列印色版相當耗時的問題。為了替省去生產端的反覆盲測，明上堂自主研發了 Mixo Swatch 色彩工程預測系統。</p>
+      <p class="intro-body intro-en">Working across print and 3D, we kept meeting the same gap: 3D modelling software has no real colour management, so printed models drift from the screen, and a brand without spot colours spends hours matching screen colour to print proofs with every client. To stop that blind trial and error, we built Mixo Swatch, our own colour engineering and prediction system.</p>
+      <p class="intro-body intro-ja">平面と立体の両方を手がける中で、私たちは同じ壁に何度も当たりました。3Dモデリングソフトには実物の色管理がなく、立体出力の色は画面からずれます。特色を使わないブランドでは、画面の色と印刷校正を合わせるだけでお客様とのやり取りに時間がかかります。こうした手探りの試し刷りをなくすため、明上堂は色彩エンジニアリング予測システム Mixo Swatch を自社開発しました。</p>
 
-      <p class="intro-body intro-en">Whether your company is planning a new brand identity system or exploring ambitious frontiers in physical 3D art, we look forward to partnering with you, transforming ideas into reality with confidence, clarity, and technical reliability. We sincerely look forward to hearing about your next project.</p>
-      <p class="intro-body intro-zh">不論您的企業正在規劃全新的品牌識別，還是想挑戰前沿的 3D 實體藝術創作，我們都期待能與您攜手，用最讓人安心的專業，陪伴您的創意行穩致遠。誠摯期待與您聊聊您的下一個企劃。</p>
-      <p class="intro-body intro-ja">貴社の全く新しいブランドアイデンティティ（CI/VI）の構築から、最先端の3D立体アート作品への挑戦まで、私たちは最も安心できる専門知識をもって寄り添い、皆様のクリエイティブが着実に、そして遠くまで届くようサポートいたします。皆様の次なるプロジェクトについて、お話しできることを心より楽しみにしております。</p>
+      <p class="intro-body intro-en"><strong>Work with us.</strong> We design brand identities, 3D forms and printed products, and we build the tools behind them: web and 3D apps, print and colour pipelines, and AI agent workflows, from first sketch to a working product. Adrian is also open to teaching, consulting and design-technology roles. If your team needs someone who designs the brand and builds the tool, tell us about your next project.</p>
+      <p class="intro-body intro-zh"><strong>與我們合作。</strong>我們設計品牌識別、3D 造型與印刷品，也打造背後的工具：網頁與 3D 應用程式、印刷與色彩流程、AI 代理工作流程，從第一張草圖一路做到能用的產品。Adrian 也歡迎教學、顧問與設計科技相關職位的邀約。如果您的團隊需要一位既能設計品牌、又能把工具做出來的夥伴，誠摯期待聽聽您的下一個企劃。</p>
+      <p class="intro-body intro-ja"><strong>お仕事のご相談。</strong>ブランドアイデンティティ、3D造形、印刷物のデザインに加え、その裏側のツール（Web・3Dアプリ、印刷とカラーのワークフロー、AIエージェントのワークフロー）を、最初のスケッチから動く製品まで作ります。アドリアンは教育・コンサルティング・デザインテクノロジー職のご依頼も歓迎しています。ブランドをデザインし、ツールまで作れる人をお探しなら、次のプロジェクトについてぜひお聞かせください。</p>
     </div><div class="intro-actions">
       <a class="intro-btn primary" href="../index.html" target="_blank" rel="noopener" data-i18n-title="intro.learn_app_title">
         <span class="intro-en">How to use ↗</span>
@@ -1656,6 +1668,11 @@ html[lang^="zh"] .intro-btn .intro-zh{display:inline}
       </a>
     </div>
 
+    <!-- Open work: every public mixocreative repository, read live from GitHub (newest first) so a new one shows
+         without an edit; the curated one-liners translate the known ones and stand in offline. Same list and rules as
+         Mixo Field (src/app/arsenal.ts there): keep both in step. -->
+    <p class="intro-arsenal-title"><span class="intro-en">Open tools on GitHub</span><span class="intro-zh">GitHub 上的開放工具</span><span class="intro-ja">GitHub で公開中のツール</span></p>
+    <ul id="introArsenal" class="intro-arsenal"></ul>
     <div class="intro-foot">brought to you by Mixo Creative Ltd. · 明上堂有限公司 · mixocreative.com</div>
   </div>
 </div>
@@ -4317,6 +4334,35 @@ function closeIntro() {
 }
 // Shown on every page load. Topbar logo + brand text re-open it.
 function _maybeShowIntro() { openIntro(); }
+
+// Open work in the intro card: public mixocreative repositories, live from GitHub, newest first; forks only when
+// curated, archived and closed ones left out. Offline (or rate-limited: 60 calls an hour) the curated list shows.
+// Same list and rules as Mixo Field's src/app/arsenal.ts: keep both in step.
+const ARSENAL_CURATED = {"mixodental": {"en": "Free browser resin support generator and editor", "zh-Hant": "免費的瀏覽器樹脂列印支撐產生與編輯器", "ja": "ブラウザで動く無料の樹脂3Dプリント用サポート生成・編集ツール"}, "mixomesh": {"en": "Browser 3D model assembly for full-colour 3D printing", "zh-Hant": "為全彩 3D 列印而做的瀏覽器模型組裝工具", "ja": "フルカラー3Dプリント向けのブラウザ組立ツール"}, "mixoswatch": {"title": "Mixo Swatch", "en": "Colour engineering between print and screen, with accurate ICC profiles", "zh-Hant": "以精準 ICC 色彩描述檔銜接印刷與螢幕的色彩工程工具", "ja": "正確なICCプロファイルで印刷と画面をつなぐカラーエンジニアリング"}, "mixo3dgen-releases": {"title": "3DGEN", "en": "Photos to 3D models on your own PC, free", "zh-Hant": "在自己的電腦上把照片變成 3D 模型，免費", "ja": "自分のPCで写真から3Dモデルを作成、無料"}, "mixo-tile-gen": {"en": "A Taiwanese majolica tile photo into a multi-colour printable 3D relief", "zh-Hant": "把台灣花磚照片變成可列印的多色 3D 浮雕", "ja": "台湾マジョリカタイルの写真を多色の3Dレリーフに"}, "mixo-ar": {"en": "Static AR viewer for 3D models", "zh-Hant": "3D 模型的 AR 檢視器", "ja": "3DモデルのARビューア"}, "comfyui-mixo3dtools": {"en": "ComfyUI nodes that combine 3D meshes into one scene", "zh-Hant": "把多個 3D 網格合成一個場景的 ComfyUI 節點", "ja": "複数の3Dメッシュを1つのシーンにまとめるComfyUIノード"}, "twsy": {"en": "\"Team Taiwan\" 3D ligature, open source", "zh-Hant": "「台灣尚勇」3D 合體字，開源", "ja": "「台湾尚勇」の3D合体字、オープンソース"}, "cia": {"en": "Code Integrity Auditor: an AI skill that audits how any codebase is wired", "zh-Hant": "程式完整性稽核：檢查任何程式碼串接是否完整的 AI 技能", "ja": "コード整合性監査：あらゆるコードの配線を点検するAIスキル"}, "ecommerce-cia": {"en": "Taiwan e-commerce payment integration and audit, as an AI skill", "zh-Hant": "台灣電商金流串接與完整性審查 AI 技能", "ja": "台湾ECの決済連携と監査のAIスキル"}, "token-economy-delegation": {"en": "Sends bulky AI work to the cheapest worker whose answer can be checked", "zh-Hant": "把繁重的 AI 工作交給最省、且結果可驗證的執行者", "ja": "重いAI作業を、結果を検証できる最も安いワーカーへ"}, "mixo-app-style": {"en": "House UI style for Mixo apps, as an agent skill", "zh-Hant": "Mixo 應用程式的介面風格，做成 AI 代理技能", "ja": "MixoアプリのUIスタイル（エージェントスキル）"}, "claude-pstack-setup": {"title": "pstack for Claude Code", "en": "Poteto's pstack ported to Claude Code, Codex and other agents", "zh-Hant": "把 Poteto 的 pstack 移植到 Claude Code、Codex 等 AI 代理", "ja": "Potetoのpstackを Claude Code・Codex などへ移植"}, "senmori": {"en": "Brand guide", "zh-Hant": "品牌指南", "ja": "ブランドガイド"}};
+const ARSENAL_EXCLUDED = new Set(['pussnpooch']);
+function _renderArsenal(repos) {
+  const list = document.getElementById('introArsenal');
+  if (!list) return;
+  const items = repos && repos.length
+    ? repos.filter(r => !r.private && !r.archived && !ARSENAL_EXCLUDED.has(r.name) && (!r.fork || r.name in ARSENAL_CURATED))
+        .sort((a, b) => b.pushed_at.localeCompare(a.pushed_at)).map(r => [r.name, r.html_url, r.description])
+    : Object.keys(ARSENAL_CURATED).map(n => [n, 'https://github.com/mixocreative/' + n, '']);
+  list.replaceChildren(...items.map(([name, url, description]) => {
+    const known = ARSENAL_CURATED[name];
+    const li = document.createElement('li');
+    const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener';
+    a.textContent = ((known && known.title) || name) + ' ↗';
+    const text = document.createElement('span');
+    if (known) for (const [lang, cls] of [['en', 'intro-en'], ['zh-Hant', 'intro-zh'], ['ja', 'intro-ja']]) {
+      const s = document.createElement('span'); s.className = cls; s.textContent = known[lang]; text.append(s);
+    } else text.textContent = description || '';
+    li.append(a, text);
+    return li;
+  }));
+}
+_renderArsenal();
+fetch('https://api.github.com/users/mixocreative/repos?per_page=100&sort=pushed')
+  .then(r => r.ok ? r.json() : null).then(d => { if (Array.isArray(d)) _renderArsenal(d); }).catch(() => {});
 
 // ── TAC profile-aware state ───────────────────────────────────────────────────
 let TAC_USER_OVERRIDE = false;
